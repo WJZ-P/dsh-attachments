@@ -1,5 +1,5 @@
 /**
- * dsh-attachments, Host half.
+ * dsh-attachment, Host half.
  *
  * This standard DSH bundle deliberately lives outside the vendored `harness/`
  * tree. Its `dsh.bundle` patch activates this Host half and its `dsh.client`
@@ -19,7 +19,7 @@ import {
 } from 'node:path'
 import { pipeline } from 'node:stream/promises'
 
-export const name = 'dsh-attachments'
+export const name = 'dsh-attachment'
 export const inject = ['webServer', 'sessions']
 
 // U+2063 is invisible but not JavaScript whitespace, so Harness's existing

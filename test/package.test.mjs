@@ -9,7 +9,7 @@ test('package declares a standard installable DSH bundle', async () => {
   const manifest = JSON.parse(await readFile(join(packageRoot, 'package.json'), 'utf8'))
   const patch = await readFile(join(packageRoot, 'cordis.patch.yml'), 'utf8')
 
-  assert.equal(manifest.name, 'dsh-attachments')
+  assert.equal(manifest.name, 'dsh-attachment')
   assert.equal(manifest.private, undefined)
   assert.equal(manifest.main, './lib/index.mjs')
   assert.equal(manifest.dsh?.bundle?.patch, './cordis.patch.yml')
@@ -32,8 +32,8 @@ test('package declares a standard installable DSH bundle', async () => {
   assert.ok(manifest.files.includes('lib/'))
   assert.ok(manifest.files.includes('assets/markdown/'))
   assert.ok(manifest.files.includes('README.en.md'))
-  assert.match(patch, /id:\s*dsh-attachments/)
-  assert.match(patch, /name:\s*dsh-attachments/)
+  assert.match(patch, /id:\s*dsh-attachment/)
+  assert.match(patch, /name:\s*dsh-attachment/)
 })
 
 test('marketplace fixture follows the standalone repository catalog schema', async () => {
@@ -50,12 +50,12 @@ test('marketplace fixture follows the standalone repository catalog schema', asy
   assert.match(catalog, /^  zh: .+。$/m)
 })
 
-test('installation docs use this repository instead of the unrelated npm package', async () => {
-  const installSpec = 'github:WJZ-P/dsh-attachments'
+test('installation docs use the published npm package', async () => {
+  const installSpec = 'dsh-attachment'
   for (const readme of ['README.md', 'README.en.md']) {
     const body = await readFile(join(packageRoot, readme), 'utf8')
     assert.match(body, new RegExp(`dsh plugin --profile web add ${installSpec}`))
-    assert.doesNotMatch(body, /dsh plugin --profile web add dsh-attachments(?:\s|$)/)
+    assert.doesNotMatch(body, /dsh plugin --profile web add github:WJZ-P\/dsh-attachments/)
   }
 })
 

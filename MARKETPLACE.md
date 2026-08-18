@@ -1,6 +1,6 @@
 # Marketplace submission notes
 
-This file tracks the current `awesome-dsh-plugin` / `dsh-market` submission contract for the standalone `dsh-attachments` package.
+This file tracks the current `awesome-dsh-plugin` / `dsh-market` submission contract for the standalone `dsh-attachment` package.
 
 ## Catalog data file
 
@@ -50,8 +50,8 @@ All three files use GitHub-hosted PNG URLs and preserve the intended storefront 
 - [x] English and Chinese plugin documentation is present.
 - [x] Catalog YAML uses the standalone repository URL, `ui` category, and factual bilingual descriptions.
 - [x] Repository is older than one day and currently has at least ten commits.
-- [x] Avoid advertising the unrelated unscoped `dsh-attachments` npm package; use the standalone GitHub install spec.
-- [ ] Select a distinct npm registry name and publish the prebuilt package (recommended, not required for the catalog PR).
+- [x] Use the distinct unscoped npm package name `dsh-attachment`.
+- [x] Publish prebuilt Host and browser artifacts through npm.
 - [x] Add the `dsh-plugin` topic to `WJZ-P/dsh-attachments` on GitHub.
 - [x] Add and review 1-8 screenshots from `assets/markdown/`.
 - [x] Rehearse README generation, `awesome-lint`, and the storefront build against a fresh catalog checkout.

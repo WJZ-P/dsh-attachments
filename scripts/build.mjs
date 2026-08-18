@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const pluginRoot = dirname(dirname(fileURLToPath(import.meta.url)))
 const outDir = join(pluginRoot, 'lib')
-const clientId = 'dsh-attachments'
+const clientId = 'dsh-attachment'
 
 await rm(outDir, { recursive: true, force: true })
 await mkdir(outDir, { recursive: true })
@@ -34,7 +34,7 @@ await build({
 
 const output = await readFile(client, 'utf8')
 if (!output.includes(`id: "${clientId}"`) || !output.includes('factory: (require)')) {
-  throw new Error('dsh-attachments does not implement the Harness lazy-CJS handoff')
+  throw new Error('dsh-attachment does not implement the Harness lazy-CJS handoff')
 }
 
-console.log(`[dsh-attachments] Built Host and browser bundles in ${outDir}`)
+console.log(`[dsh-attachment] Built Host and browser bundles in ${outDir}`)

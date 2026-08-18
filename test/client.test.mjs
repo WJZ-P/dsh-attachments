@@ -15,7 +15,7 @@ globalThis.window = {
 }
 
 await import(`${pathToFileURL(clientPath).href}?client-test=${Date.now()}`)
-assert.equal(registered?.id, 'dsh-attachments')
+assert.equal(registered?.id, 'dsh-attachment')
 const client = registered.factory((specifier) => {
   if (specifier === 'react') {
     return {

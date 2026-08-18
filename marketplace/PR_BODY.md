@@ -4,7 +4,7 @@
 - add factual English and Chinese descriptions
 - register three GitHub-hosted storefront screenshots
 
-`dsh-attachments` adds file and folder drag-and-drop attachments to the DSH Web
+`dsh-attachment` adds file and folder drag-and-drop attachments to the DSH Web
 UI. It contributes composer/history cards through extension slots, stores durable
 attachment metadata, and materializes submitted files and directory trees into
 the active workspace. Native image handling remains on the Harness image path.
@@ -20,9 +20,8 @@ the active workspace. Native image handling remains on the Harness image path.
 - [x] `npx awesome-lint README.md`
 - [x] `node scripts/build-site.mjs`
 
-The npm package with the same unscoped name belongs to another repository, so
-the catalog should retain its generated standalone GitHub install command:
+The prebuilt npm package installs directly into the Web profile:
 
 ```sh
-dsh plugin --profile web add github:WJZ-P/dsh-attachments
+dsh plugin --profile web add dsh-attachment
 ```

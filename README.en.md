@@ -1,6 +1,6 @@
 <div align="center">
 
-# dsh-attachments
+# dsh-attachment
 
 <img src="assets/markdown/attachment.svg" alt="Attachment icon" width="250" height="250" />
 
@@ -17,7 +17,7 @@
 
 ---
 
-`dsh-attachments` adds file and folder attachments to the DeepSeek Harness Web UI. Images continue through Harness's native image pipeline; the plugin handles generic files and complete directory trees.
+`dsh-attachment` adds file and folder attachments to the DeepSeek Harness Web UI. Images continue through Harness's native image pipeline; the plugin handles generic files and complete directory trees.
 
 ## Features
 
@@ -51,16 +51,11 @@ Multiple native image previews share the composer attachment rail used by plugin
 
 ## Install
 
-Install the standalone repository directly from GitHub into a native DSH `web`
-profile:
+Install the prebuilt package from npm into a native DSH `web` profile:
 
 ```sh
-dsh plugin --profile web add github:WJZ-P/dsh-attachments
+dsh plugin --profile web add dsh-attachment
 ```
-
-This explicit source is intentional: the unscoped `dsh-attachments` name on npm
-belongs to a different project. The marketplace uses this standalone GitHub
-repository until the plugin has a distinct registry package.
 
 Build and install a local checkout:
 
@@ -80,7 +75,7 @@ dsh --profile web
 Remove the plugin:
 
 ```sh
-dsh plugin --profile web remove dsh-attachments
+dsh plugin --profile web remove dsh-attachment
 ```
 
 ## DSH package contract

@@ -1,10 +1,10 @@
-/** dsh-attachments browser half. */
+/** dsh-attachment browser half. */
 
 import {
   memo, useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore,
 } from 'react'
 
-const CLIENT_BUNDLE_ID = 'dsh-attachments'
+const CLIENT_BUNDLE_ID = 'dsh-attachment'
 const AUTO_DRAFT_MARKER = '\u2063'
 const ATTACHMENT_SOURCE_FIELD = 'dshAttachments'
 const ROUTE_PREFIX = '/dsh-attachments/files'

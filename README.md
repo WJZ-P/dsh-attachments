@@ -1,6 +1,6 @@
 <div align="center">
 
-# dsh-attachments
+# dsh-attachment
 
 <img src="assets/markdown/attachment.svg" alt="附件图标" width="250" height="250" />
 
@@ -60,14 +60,11 @@
 
 ## 🚀 安装
 
-当前版本可直接从独立 GitHub 仓库安装到原生 DSH 的 `web` profile：
+当前版本可直接从 npm 安装到原生 DSH 的 `web` profile：
 
 ```bash
-dsh plugin --profile web add github:WJZ-P/dsh-attachments
+dsh plugin --profile web add dsh-attachment
 ```
-
-> [!IMPORTANT]
-> npm 上未带 scope 的 `dsh-attachments` 已属于另一个项目，因此当前安装命令显式指定本 GitHub 仓库。
 
 检查组合后的配置并启动 DSH：
 
@@ -79,7 +76,7 @@ dsh --profile web
 移除插件：
 
 ```bash
-dsh plugin --profile web remove dsh-attachments
+dsh plugin --profile web remove dsh-attachment
 ```
 
 ## 🧭 工作流程

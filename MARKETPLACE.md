@@ -14,6 +14,16 @@ data/plugins/WJZ-P__dsh-attachments.yml
 
 Its category is `ui`, rendered as **UI Enhancements / UI 增强**. The entry URL points directly to the standalone repository, and its display name follows the catalog's `owner/repo` convention.
 
+## Project icon
+
+The package declares its project icon through `package.json#icon`:
+
+```text
+https://raw.githubusercontent.com/WJZ-P/dsh-attachments/main/assets/markdown/attachment.svg
+```
+
+The catalog YAML currently accepts only `url`, `name`, `category`, `description`, and `tarball`; the icon URL therefore stays in the package manifest and PR material rather than an unknown catalog field.
+
 After copying the file, regenerate the catalog output as required upstream:
 
 ```sh

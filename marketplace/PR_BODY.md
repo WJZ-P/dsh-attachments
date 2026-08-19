@@ -3,6 +3,7 @@
 - list `WJZ-P/dsh-attachments` under UI Enhancements
 - add factual English and Chinese descriptions
 - register three GitHub-hosted storefront screenshots
+- provide the project icon: https://raw.githubusercontent.com/WJZ-P/dsh-attachments/main/assets/markdown/attachment.svg
 
 `dsh-attachment` adds file and folder drag-and-drop attachments to the DSH Web
 UI. It contributes composer/history cards through extension slots, stores durable

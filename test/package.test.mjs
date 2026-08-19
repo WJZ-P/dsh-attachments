@@ -10,6 +10,7 @@ test('package declares a standard installable DSH bundle', async () => {
   const patch = await readFile(join(packageRoot, 'cordis.patch.yml'), 'utf8')
 
   assert.equal(manifest.name, 'dsh-attachment')
+  assert.equal(manifest.icon, './assets/markdown/attachment.svg')
   assert.equal(manifest.private, undefined)
   assert.equal(manifest.main, './lib/index.mjs')
   assert.equal(manifest.dsh?.bundle?.patch, './cordis.patch.yml')
@@ -48,6 +49,8 @@ test('marketplace fixture follows the standalone repository catalog schema', asy
   assert.match(catalog, /^category: ui$/m)
   assert.match(catalog, /^  en: .+\.$/m)
   assert.match(catalog, /^  zh: .+。$/m)
+  const prBody = await readFile(join(packageRoot, 'marketplace', 'PR_BODY.md'), 'utf8')
+  assert.match(prBody, /https:\/\/raw\.githubusercontent\.com\/WJZ-P\/dsh-attachments\/main\/assets\/markdown\/attachment\.svg/)
 })
 
 test('installation docs use the published npm package', async () => {
